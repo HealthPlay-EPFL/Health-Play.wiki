@@ -1,6 +1,7 @@
 # Summary for sprint 2 
 ## Baptiste (Scrum Master)
 I spent most of my working time learning about the navigation and the menu system in android studio, how to link fragment container, navigation bar, menu and fragments. I think that "Design the home screen" was a too wide subject since I underestimated that the home screen needed a way to navigate between all the parts of the app. I won't implement the home page yet since I have to wait for some features to be implemented.
+Moreover, I had a hard time with tests, and I haven't figured out how to test my part yet.
 ## Antoine R.
 I spent a lot of time learning more about the interface and making the visuals for the Games Menu, I learnt about transitions between Activities to smoothly transition to the Game Description activity. I might come back to the visuals later.
 ## Albin
