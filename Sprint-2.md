@@ -9,6 +9,7 @@ It took me a lot of time to understand how to use pre-java 11 HTTP APIs. After t
 
 Other than that, I think I could have chosen a task that is a little less long so to fit in better with my prediction.
 ## Antoine M.
+I spent a lot of time for learning about the interface graphic. I have problem about writing the code of the test. I check manually by touching the screen and the activity launch an another activity, whereas the test doesn't want to touch the screen. I will try again to write this test later.
 ## Etienne
 I had to do a lot of documentation researches, after that I had to add Firebase to the project, it took me a while because some Gradle options/dependencies denied me from doing so. Other than that , implementing the database was not that difficult even-thought i had to create the users ids manually because the Authentification part is still not linked to my task.
 ## Overall team
