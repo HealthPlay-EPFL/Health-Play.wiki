@@ -4,7 +4,9 @@
 I had a lot of trouble trying to understand the Firebase database API. Unfortunately, I was not able to test my code because I still do not understand how to test layouts with Firebase. For the next time, I will try to ask more questions on the forum and earlier if I have problems that I do not find answers on the Internet or from my collegues.
 
 ## Baptiste
-
+I implemented the calendar in the main Fragment. Right now it is linked to the database but the code is hardcorded.
+I had a lot of problem with the database, and I will fix it during the next sprint.
+I estimated the time well, but didn't expect the database to be that buggy
 ## Antoine R.
 I upgraded the visuals for the games menu before writing some proper descriptions for both games. Then I went on to implementing the basic functionalities of the Plantnet API and linked the Planthunt play button to a basic activity demonstrating these features. Everything went pretty smoothly before trying to merge the branch to the master which failed some gradle requirements despite all tests working locally.
 
