@@ -10,7 +10,7 @@ I upgraded the visuals for the games menu before writing some proper description
 ## Albin
 
 ## Antoine M.
-
+I caught the covid. But I created a fragment that displays a bar graph. This bar graph can represent the average calories consumed by day in a week or year. And this bar graph can represent the same thing but with the sum of Health Points. I spend lot of time to understand the fragment API and the BarChart API. With the covid, I didn't have the time to implement the entries of the graph. Normally we read the database to obtain the entries of the graph but I didn't implement it.
 ## Etienne
 
 ## Overall team
