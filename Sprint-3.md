@@ -1,6 +1,7 @@
 # Summary for Sprint 3
 
 ## Ozan (Scrum Master)
+I had a lot of trouble trying to understand the Firebase database API. Unfortunately, I was not able to test my code because I still do not understand how to test layouts with Firebase. For the next time, I will try to ask more questions on the forum and earlier if I have problems that I do not find answers on the Internet or from my collegues.
 
 ## Baptiste
 
