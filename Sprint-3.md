@@ -13,6 +13,7 @@ I have implemented the authentification and the navigation of the authentificati
 ## Antoine M.
 I caught the covid. But I created a fragment that displays a bar graph. This bar graph can represent the average calories consumed by day in a week or year. And this bar graph can represent the same thing but with the sum of Health Points. I spend lot of time to understand the fragment API and the BarChart API. With the covid, I didn't have the time to implement the entries of the graph. Normally we read the database to obtain the entries of the graph but I didn't implement it.
 ## Etienne
+I have designed and implemented a user profile interface that track in real time the fields that are stored in firebase realtime database.The api that firebase provides is not really adapted to the project making it hard to use it efficiently. I had to combine the authentification feature and the profileSettings feature creating a lot of bugs which took a lot of time to fix.
 
 ## Overall team
 Overall, we all had some troubles this week but less than last week. Unfortunately, Antoine M. had Covid and was unable to participate in our standup meetings that we did on monday and thursday.
