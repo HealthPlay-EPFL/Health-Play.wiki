@@ -15,3 +15,5 @@ I caught the covid. But I created a fragment that displays a bar graph. This bar
 ## Etienne
 
 ## Overall team
+Overall, we all had some troubles this week but less than last week. Unfortunately, Antoine M. had Covid and was unable to participate in our standup meetings that we did on monday and thursday.
+If we did not have problems, we would have all finished our tasks on time. Besided that and besides Antoine M., we were able to implement all of our user stories for this sprint.
