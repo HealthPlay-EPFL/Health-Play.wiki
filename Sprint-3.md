@@ -9,7 +9,7 @@ I had a lot of trouble trying to understand the Firebase database API. Unfortuna
 I upgraded the visuals for the games menu before writing some proper descriptions for both games. Then I went on to implementing the basic functionalities of the Plantnet API and linked the Planthunt play button to a basic activity demonstrating these features. Everything went pretty smoothly before trying to merge the branch to the master which failed some gradle requirements despite all tests working locally.
 
 ## Albin
-
+I have implemented the authentification and the navigation of the authentification. Instead of thinking of FireBaseUI as a functional library, I've used it as an example and it worked better this way. However testing the Firebase code was really cumbersome and useless because FireBase use already tested code. I've tried to do it for the code coverage but finally I've decided against it.
 ## Antoine M.
 I caught the covid. But I created a fragment that displays a bar graph. This bar graph can represent the average calories consumed by day in a week or year. And this bar graph can represent the same thing but with the sum of Health Points. I spend lot of time to understand the fragment API and the BarChart API. With the covid, I didn't have the time to implement the entries of the graph. Normally we read the database to obtain the entries of the graph but I didn't implement it.
 ## Etienne
