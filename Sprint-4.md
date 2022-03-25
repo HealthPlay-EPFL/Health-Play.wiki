@@ -5,6 +5,7 @@
 I've implemented the pose detection camera however I need to change the layout and the parameters to optimise the results. Next week I want to test this part of the code.
 
 ## Ozan
+I implemented what I needed to do and I did it faster than what I planned so to compensate I tried to increase the test coverage for other parts of the code. However, I was still unable to test activities that have dependencies and I am unable to extract those or to try and mock them. For next week, I'll try to improve the coverage more and try to understand how to do those tests.
 
 ## Baptiste
 Overall my week went well, I spent the expected time on my part and achieved my goal. 
