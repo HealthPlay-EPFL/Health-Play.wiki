@@ -2,6 +2,8 @@
 
 ## Albin (Scrum Master)
 
+I've implemented the pose detection camera however I need to change the layout and the parameters to optimise the results. Next week I want to test this part of the code.
+
 ## Ozan
 
 ## Baptiste
@@ -16,4 +18,4 @@ I however still struggle on tests, because I have to check if the correct String
 
 ## Overall team
 
-This week has been successful for most of the team. However some part of the cide have poor code coverage and will need intensive testing. That why the big objective of next week is to test these part of the code>
+This week has been successful for most of the team. However some part of the cide have poor code coverage and will need intensive testing. That why the big objective of next week is to test these part of the code.
