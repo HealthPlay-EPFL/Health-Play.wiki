@@ -12,12 +12,12 @@ Overall my week went well, I spent the expected time on my part and achieved my 
 I however still struggle on tests, because I have to check if the correct String is printed depending on the status of the user (loged in/no stats at all/ no stats for this day), and login in and login out is pretty buggy when 2 tests are using them.
 
 ## Antoine R.
+I implemented the ability to take a picture from the app and store it both in the app files and in the Firebase storage. The link to the image in the Storage is then used to connect to the Plantnet Api and identify the plant. It went fairly well except for testing the camera result which took longer than expected. I need to link it to the actual user profile next week as well as make it work offline.
 
 ## Antoine M.
 I spent a lot of time to read the database and parse it to use this data for my graph and I finished the link with the graph and the database. I have problems with test and I wanted make another tests on another classes for the test coverage and I haven't time for it.
 
 ## Etienne
-I spent a lot of time learning how to use mockito, had to split the class User in two to classes. I also had to add some new methods to be able to test everything.
 
 ## Overall team
 
