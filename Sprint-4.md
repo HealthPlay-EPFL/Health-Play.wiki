@@ -13,6 +13,7 @@ I however still struggle on tests, because I have to check if the correct String
 ## Antoine R.
 
 ## Antoine M.
+I spent a lot of time to read the database and parse it to use this data for my graph and I finished the link with the graph and the database. I have problems with test and I wanted make another tests on another classes for the test coverage and I haven't time for it.
 
 ## Etienne
 
