@@ -18,6 +18,7 @@ I implemented the ability to take a picture from the app and store it both in th
 I spent a lot of time to read the database and parse it to use this data for my graph and I finished the link with the graph and the database. I have problems with test and I wanted make another tests on another classes for the test coverage and I haven't time for it.
 
 ## Etienne
+I did a lot of research on how to use Mockito to simulate the database. I also had to split the User class into two new classes to make it testable. I encountered a lot of unexpected behaviours due to the fact that interacting with Firebase requires the use of chain of method calls as well as lambdas.
 
 ## Overall team
 
