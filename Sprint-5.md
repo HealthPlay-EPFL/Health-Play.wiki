@@ -5,6 +5,7 @@
 
 
 ## Ozan
+This week everything seem to have went smoothly for the first time since the begginning of the semester. I implemented everything I needed to.
 
 ## Baptiste
 
