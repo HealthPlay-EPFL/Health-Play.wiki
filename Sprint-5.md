@@ -2,10 +2,11 @@
 
 ## Etienne (Scrum Master)
 
-
+## Albin
+This week I've experience Cirrus CI meaning whatever I do I can't push my code because the code compile localy but it doesn't compile on Cirus CI.
+This issue is applicable for everything test code ...
 
 ## Ozan
-This week everything seem to have went smoothly for the first time since the begginning of the semester. I implemented everything I needed to.
 
 ## Baptiste
 
