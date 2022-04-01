@@ -9,6 +9,7 @@
 ## Baptiste
 
 ## Antoine R.
+This week I implemented the user plant collection on Firebase and I cleaned up my APIs codes so that Osan could reuse the camera system for the barcode scanning. Linking user pictures to the collection took the expected amount of time but the ListView display was complex to figure out and I did not have time to implement as many tests as I wanted.
 
 ## Antoine M.
 
