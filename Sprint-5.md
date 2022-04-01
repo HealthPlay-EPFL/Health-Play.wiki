@@ -11,6 +11,8 @@ This week everything seemed to have gone smoothly for the first time since the b
 For next week, I'll try to implement the camera API to user for barcode scanning.
 
 ## Baptiste
+This week I didn't manage to find an efficient way to test the Frag_home fragment. I decided to keep buttons to switch between the calendar and the graphs.
+I didn't spend enough time working this week, as wasn't feeling great mentaly.
 
 ## Antoine R.
 This week I implemented the user plant collection on Firebase and I cleaned up my APIs codes so that Osan could reuse the camera system for the barcode scanning. Linking user pictures to the collection took the expected amount of time but the ListView display was complex to figure out and I did not have time to implement as many tests as I wanted.
