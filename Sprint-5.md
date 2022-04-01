@@ -3,8 +3,7 @@
 ## Etienne (Scrum Master)
 
 ## Albin
-This week I've experience Cirrus CI meaning whatever I do I can't push my code because the code compile localy but it doesn't compile on Cirus CI.
-This issue is applicable for everything test code ...
+This week I've experience Cirrus CI meaning whatever I do I can't push my code because the code compile localy but it doesn't compile on Cirus CI. The diffrent random errors given by Cirrus CI are useless because i can only check locally that there is no error whatsoever. Given that, I've decided to change the ml package for pose detection but same problem with Cirrus CI.
 
 ## Ozan
 This week everything seemed to have gone smoothly for the first time since the beginning of the semester. I implemented everything I needed to, augmented some coverage and corrected some bugs.
