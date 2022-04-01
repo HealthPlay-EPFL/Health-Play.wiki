@@ -7,6 +7,8 @@ This week I've experience Cirrus CI meaning whatever I do I can't push my code b
 This issue is applicable for everything test code ...
 
 ## Ozan
+This week everything seemed to have gone smoothly for the first time since the beginning of the semester. I implemented everything I needed to, augmented some coverage and corrected some bugs.
+For next week, I'll try to implement the camera API to user for barcode scanning.
 
 ## Baptiste
 
