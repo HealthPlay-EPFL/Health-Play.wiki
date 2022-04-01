@@ -14,6 +14,7 @@ This issue is applicable for everything test code ...
 This week I implemented the user plant collection on Firebase and I cleaned up my APIs codes so that Osan could reuse the camera system for the barcode scanning. Linking user pictures to the collection took the expected amount of time but the ListView display was complex to figure out and I did not have time to implement as many tests as I wanted.
 
 ## Antoine M.
+This week, I begin to resize the element of interface for different size of the screen, I finish the dataMap in modifying the Graph_Stat fragment, I solve the bug of the logo is not in center, and I implement a fragment version of the GameMenu for use the button navigation.
 
 ## Etienne
 
