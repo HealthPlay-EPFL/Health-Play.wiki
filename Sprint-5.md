@@ -17,6 +17,8 @@ This week I implemented the user plant collection on Firebase and I cleaned up m
 
 ## Etienne
 
+The week was much simpler for me because i didn't have to create a new class/activity, i only had to make the code more modular and apply the theme fo each activity. The difficult part was the calendar because it didd't work like the rest of the widgets.
+
 ## Overall team
 
 In general, the tasks were less challenging than last week, which means we had less difficulty implementing them. Two of our group members were focused on adding more tests to some activities, the code coverage should now be more acceptable than last week, for these activities. 
