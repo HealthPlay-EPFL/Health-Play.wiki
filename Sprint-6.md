@@ -1,4 +1,4 @@
-# Summary for Sprint 5
+# Summary for Sprint 6
 
 ## Antoine R. (Scrum Master)
 
@@ -17,5 +17,4 @@ This week I fixed some tests that were not recognized by CodeClimate. I created 
 
 ## Overall team
 
-In general, the tasks were less challenging than last week, which means we had less difficulty implementing them. Two of our group members were focused on adding more tests to some activities, the code coverage should now be more acceptable than last week, for these activities.
-We had two scrum meetings, one on Tuesday and the other on Thursday.
+In general,
