@@ -15,7 +15,7 @@ Overall, I spent the good amount of time of the task !
 I had some trouble with ListAdapters, but I figured it out by creating a custom one 
 
 ## Antoine M.
-This week, I created a cache to save the stats, to see the stats in the graph, and in the calendar when the user is offline. There is Firebase Persistence but I needed the id of the user and when he is offline, I can't have his id, so I create the text file in json for the cache.
+This week, I created a cache to save the stats, to see the stats in the graph, and in the calendar when the user is offline. There is Firebase Persistence but I needed the id of the user and when he is offline, I can't have his id, so I create the text file in json for the cache. The next week I will redisign the activity into fragment, resize the element for different size of the screen, add new value in the cache for the profile.
 
 ## Etienne
 My first idea was to let the user crop the image before saving it as a profile picture, but the library did not really work on java 8 so i gave on that idea. I had to find a library to be able to lad an image into an ImageView using a url, the first one i tried did not work.
