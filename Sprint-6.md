@@ -18,4 +18,4 @@ This week I fixed some tests that were not recognized by CodeClimate. I created 
 
 ## Overall team
 
-In general,
+In general, things went fine for the team this week, some had build problems with Cirrus CI but everyone managed to get his job done.
