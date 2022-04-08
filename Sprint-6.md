@@ -6,6 +6,7 @@
 I've been able to build my previous code. I've added the multiple pose detection. And I've added the test required for the authentification of the user. Everything went pretty smoothly except the building part with Cirus CI where I have used a lot of very obscure technics from stack overflow that doesn't concretly change the code of the app so that it build. 
 
 ## Ozan
+I used a different API than Antoine. I had a lot of trouble first to make the API work. I spent a lot of time to try and find why it was not working and turns out that Android Emulator API 32 was the problem, so I switched my Emulator to API 30 and it worked. However, I encountered another problem where the tests about the camera fail to launch on the CI although they work locally or on a real Android device, so I had to comment out those tests for the moment being as I cannot find any suitable solutions, not even on the Internet. For next week, I'll try to implement more features about the products that someone can scan. 
 
 ## Baptiste
 
