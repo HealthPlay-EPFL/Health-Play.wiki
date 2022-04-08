@@ -13,6 +13,7 @@ I've been able to build my previous code. I've added the multiple pose detection
 This week I fixed some tests that were not recognized by CodeClimate. I created the lobby system in the database and made a basic Host lobby screen. Finally I quickly designed the basic UI for the entire Planthunt game which I will start implementing next week. It took longer than expected to fix and create tests but the lobby part went pretty smoothly.
 
 ## Antoine M.
+This week, I create a cache to save the stats, to see the stats in the graph, and in the calendar when the user is offline. There is Firebase Persistence but I needed the id of the user and when he is offline, I can't have his id, so I create the text file in json for the cache.
 
 ## Etienne
 
