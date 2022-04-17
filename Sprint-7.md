@@ -1,4 +1,4 @@
-# Summary for Sprint 6
+# Summary for Sprint 7
 
 ## Antoine M. (Scrum Master)
 
@@ -9,7 +9,6 @@
 ## Ozan
 
 ## Baptiste
-
 
 ## Etienne
 
