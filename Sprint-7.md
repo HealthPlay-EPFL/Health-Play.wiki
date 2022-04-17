@@ -3,6 +3,7 @@
 ## Antoine M. (Scrum Master)
 
 ## Antoine R.
+This week I continued implementing the lobby system with the join method, it was a bit harder than last week but things went pretty smoothly, I also designed the final layout for the Planthunt game which I will implement next week.
 
 ## Albin
 
