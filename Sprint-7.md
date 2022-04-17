@@ -8,6 +8,7 @@ This week I continued implementing the lobby system with the join method, it was
 ## Albin
 
 ## Ozan
+This week went pretty smoothly. I did not manage to correct the cirrus bug for the tests on the camera as I did not recieve further information on the course forum so for now on this is in stand-by.
 
 ## Baptiste
 
