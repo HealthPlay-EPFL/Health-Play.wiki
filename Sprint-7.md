@@ -1,6 +1,7 @@
 # Summary for Sprint 7
 
 ## Antoine M. (Scrum Master)
+I transform the profile's activity, the barcode scan activity and the game menu, description into fragments. I try to do it for the sign in activity but I have a big problem with the package databinding because in example when I add a new element on the view, the databinding's objects wont compile in the code. I don't understand this but I try again in the next sprint.
 
 ## Antoine R.
 This week I continued implementing the lobby system with the join method, it was a bit harder than last week but things went pretty smoothly, I also designed the final layout for the Planthunt game which I will implement next week.
