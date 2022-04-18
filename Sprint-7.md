@@ -12,6 +12,8 @@ This week I continued implementing the lobby system with the join method, it was
 This week went pretty smoothly. I did not manage to correct the cirrus bug for the tests on the camera as I did not recieve further information on the course forum so for now on this is in stand-by.
 
 ## Baptiste
+This week I implemented a filter when looking for a friend to add and the display of the profile pictures on the friend list. I didn't manage to implement this an do tests in 7h hours, so I haven't done any test yet, I'll do this next week. 
+I had trouble with the Custom ListAdapter, and I didn't manage to find a way to find in which fragment the listAdapter is in, in order to change the Remove Friend to Add Friend, so I created another ListAdapter with almost the same elements, except the Add button and the Filter option.
 
 ## Etienne
 This week I had to implement the leaderBoard, finding a way to sort users by their daily health points was the hardest part, so having to reset the leaderBoard every day was not easy. I had to take into consideration that not all users have health points that day, which means they are not ranked.
