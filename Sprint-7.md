@@ -7,7 +7,8 @@ I transform the profile's activity, the barcode scan activity and the game menu,
 This week I continued implementing the lobby system with the join method, it was a bit harder than last week but things went pretty smoothly, I also designed the final layout for the Planthunt game which I will implement next week.
 
 ## Albin
-
+This week I've create the authentification module of kneetag. It went well I've created a way to select who is playing with who and created 2 types of game the ranked one and the unranked. To do so I have locked the maximun personne detected to 2. However kneetag know need the pose detection to work in horizontal and vertical layer and to have a better GUI because the game is confusing right know.
+ 
 ## Ozan
 This week went pretty smoothly. I did not manage to correct the cirrus bug for the tests on the camera as I did not recieve further information on the course forum so for now on this is in stand-by.
 
