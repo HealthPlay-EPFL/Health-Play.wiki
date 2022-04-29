@@ -12,6 +12,7 @@ This week I implemented the layout for the entire planthunt game which I will fi
 ## Albin
  
 ## Ozan
+This week, I implemented the ability for the user to choose which metrics to input in their database for a product. I also changed a bit the layout of the product information page. So I did not have any problems and manage to do all my tasks on time.
 
 ## Etienne
 
