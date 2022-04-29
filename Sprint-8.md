@@ -19,3 +19,4 @@ This week, I implemented the ability for the user to choose which metrics to inp
 This week, I discovered a lot of bugs last week regarding the synchronization with the database that I had to fix before coding the new features, the rest was not that hard, the hardest parts were in the details like not being able to add yourself as a friend. 
 
 ## Overall team
+Overall it went well for everyone. We had trouble merging once again because of CirusCI.
