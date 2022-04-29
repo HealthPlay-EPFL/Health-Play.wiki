@@ -8,8 +8,9 @@ This week, I transform the signedInActivity into a fragment and I try to transfo
 
 ## Antoine R.
 This week I implemented the layout for the entire planthunt game which I will finish next week with the main screen of the game. I started on reimplementing the navigation part but I didn't have time to finish since polishing the visuals took longer than expected.
-
+ 
 ## Albin
+This week went well I've updated the GUI with better knee visualization a forced horizontal layout that displayed correcly the carracteristics of the game like the name of the diffrent players. The switch button was problematic, internet's ressource where useless to create this switch so it took me a lot of time.
  
 ## Ozan
 This week, I implemented the ability for the user to choose which metrics to input in their database for a product. I also changed a bit the layout of the product information page. So I did not have any problems and manage to do all my tasks on time.
