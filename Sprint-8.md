@@ -1,4 +1,4 @@
-# Summary for Sprint 7
+# Summary for Sprint 8
 
 ## Baptiste (Scrum Master)
 This week I learned a lot about Espresso tests, and I then tested the whole friend list part. The time estimation was pretty accurate, even tho I spent more than planned with all the documentation. 
