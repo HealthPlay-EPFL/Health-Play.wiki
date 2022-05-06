@@ -15,6 +15,7 @@ This week I implemented the first working version of the Planthunt game. It took
 This week I worked on the QRCode generator and the display of actual usernames in the friend list. Overall it went well, I had some unexpected bugs that I had to fix due to displaying usernames but keeping userID as the friend main attribute. 
 I did manage well my time since 1 task was shorter and 1 longer than expected.
 ## Etienne
+This week I had to change the way I store the leader board in the database so that I can represent users with their username and not their ID, but also to remove a bug where firebase considers a board whose keys are all integers as an Arraylist. I also added some unit tests for the backend (Database class), I had to do a lot of mocking with mockito. 
 
 ## Overall team
 This week, the team worked well. We did our usual scum meetings on tuesday and thursday. We could still try to do the merging a little bit earlier.
