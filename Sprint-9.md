@@ -15,3 +15,4 @@ I did manage well my time since 1 task was shorter and 1 longer than expected.
 ## Etienne
 
 ## Overall team
+This week, the team worked well. We did our usual scum meetings on tuesday and thursday. We could still try to do the merging a little bit earlier.
