@@ -10,7 +10,8 @@ This week I implemented the first working version of the Planthunt game. It took
 ## Albin
  
 ## Baptiste
-
+This week I worked on the QRCode generator and the display of actual usernames in the friend list. Overall it went well, I had some unexpected bugs that I had to fix due to displaying usernames but keeping userID as the friend main attribute. 
+I did manage well my time since 1 task was shorter and 1 longer than expected.
 ## Etienne
 
 ## Overall team
