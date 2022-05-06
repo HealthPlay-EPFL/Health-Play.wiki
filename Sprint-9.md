@@ -3,6 +3,7 @@
 ## Ozan (Scrum Master)
 
 ## Antoine M.
+This week, I implemented the possibility for the user to switch the app's language. It took longer because I have the unexpected bug with the theme. I remark that the many tests on the fragment use a fragmentScenario which launch in container the fragment and this fragment is not associated with the activity and when we launch these test, it can fail in the random way because we use attribute definied in the theme and a theme is associated with a activity. The next week I make many functional test for the fragment.
 
 ## Antoine R.
 This week I implemented the first working version of the Planthunt game. It took longer than expected since testing a multiplayer game on a single device is challenging. I cleaned up my Firebase lobby system which is now more condensed and should be more fitting to add new requirements such as deleting the lobby when host left for example. Next week, I am planning on writing tests for this week's code as well as fix many bugs that would appear if the user messes up with the back button while in the game.
