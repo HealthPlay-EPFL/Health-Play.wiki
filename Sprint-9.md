@@ -1,7 +1,7 @@
 # Summary for Sprint 9
 
 ## Ozan (Scrum Master)
-This week, I was able to implement everything that I needed to. However, with the team's approval, I changed the time I gave to my tasks, because I found out that it would be better to have a better layout for adding firends than just planly adding them in the background without asking the user. For next week, I will try to make a list of porducts that user entered in their profile.
+This week, I was able to implement everything that I needed to. However, with the team's approval, I changed the time I gave to my tasks, because I found out that it would be better to have a better layout for adding firends than just planly adding them in the background without asking the user. For next week, I will try to make a list of porducts that user entered in their profile. Note that I did not change the expected time for my tasks for this week, I left the ones I chose at the beginning of the spring. But issues #194 stayed the same, #196 increased from 1h to 4h to make better visuals and #180 decreased by 2 hours to spend more time on the QR code scanning part.
 
 ## Antoine M.
 This week, I implemented the possibility for the user to switch the app's language. It took longer because I have the unexpected bug with the theme. I remark that the many tests on the fragment use a fragmentScenario which launch in container the fragment and this fragment is not associated with the activity and when we launch these test, it can fail in the random way because we use attribute definied in the theme and a theme is associated with a activity. The next week I make many functional test for the fragment.
