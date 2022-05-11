@@ -10,6 +10,7 @@ This week, I implemented the possibility for the user to switch the app's langua
 This week I implemented the first working version of the Planthunt game. It took longer than expected since testing a multiplayer game on a single device is challenging. I cleaned up my Firebase lobby system which is now more condensed and should be more fitting to add new requirements such as deleting the lobby when host left for example. Next week, I am planning on writing tests for this week's code as well as fix many bugs that would appear if the user messes up with the back button while in the game.
  
 ## Albin
+This week I've implement the winner recognition it went well. However it requiered a lot of testing in order to know what works the best.  The model initially doesn't contains the hand recognition so i've added the hand to the model in order to get a better accuracy.
  
 ## Baptiste
 This week I worked on the QRCode generator and the display of actual usernames in the friend list. Overall it went well, I had some unexpected bugs that I had to fix due to displaying usernames but keeping userID as the friend main attribute. 
