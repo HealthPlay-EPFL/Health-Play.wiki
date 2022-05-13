@@ -12,6 +12,7 @@ This week, I spent lot of time to simulate click on a button navigation to testi
 	at androidx.camera.lifecycle.ProcessCameraProvider.bindToLifecycle(ProcessCameraProvider.java:470)). It's incomprehensible because on the fragment there is not a camera.
 
 ## Etienne
+This week I created a monthly version of the leaderboard, the hardest part was to create as few new methods as possible and to synchronize the two leaderboards and the user profile. I also created two timers for the leaderboards, one that displays the time left until the next month and one that displays the time left until the next day.
 
 ## Baptiste
 This week I worked on a chat system between friends. I planned 7hours because I knew I could use some API or some already done code, which I did. But I had to adapt it to the app, fix some features that wasn't working, and I had to test the classes. Overall, I spent more than expected  because of tests and permissions, and I couldn't obtain 100% coverage on every classes, which is something I will work on next sprint.
