@@ -8,6 +8,7 @@ This week I fixed some visual bugs in the Planthunt game as well as added a lot 
 ## Ozan
 
 ## Antoine M.
+This week, I spent lot of time to simulate click on a button navigation to testing the fragments. Frag Home crash each time I want to test the sign out and delete account, and I can't testing Frag Home because I can't simulate a click on the case of the calendar view. The next week, I will make more test and recreate and fix Frag home and I will add the possibility to see the profile in offline mode.
 
 ## Etienne
 
