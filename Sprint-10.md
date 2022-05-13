@@ -1,6 +1,7 @@
 # Summary for sprint 10
 ## Albin (Scrum Master)
-Using the database was harder than what I thought. In order to make it work I have modified it. The layout modification and communication beween the activities was relatively easy.
+Using the database was harder than what I thought. In order to make it work I have modified it. The layout modification and communication beween the activities was relatively easy. However my test where failling on cirrus but where functionning locally si I've commented them. 
+
 ## Antoine R.
 This week I fixed some visual bugs in the Planthunt game as well as added a lot of tests to both the navigation and the database connection. The tests took longer than expected since Cirrus was not very kind with me but after 2 reruns it decided to work. Next week, I will fix some bugs appearing when the user doesn't play the game as intended as well as help with the visuals of the overall app.
 
