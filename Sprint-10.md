@@ -15,3 +15,4 @@ This week I fixed some visual bugs in the Planthunt game as well as added a lot 
 This week I worked on a chat system between friends. I planned 7hours because I knew I could use some API or some already done code, which I did. But I had to adapt it to the app, fix some features that wasn't working, and I had to test the classes. Overall, I spent more than expected  because of tests and permissions, and I couldn't obtain 100% coverage on every classes, which is something I will work on next sprint.
 
 ## Overall team
+This week, the team worked well. We did our usual scrum meetings on tuesday and thursday and merged at the right time.
