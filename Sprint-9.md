@@ -19,4 +19,4 @@ I did manage well my time since 1 task was shorter and 1 longer than expected.
 This week I had to change the way I store the leader board in the database so that I can represent users with their username and not their ID, but also to remove a bug where firebase considers a board whose keys are all integers as an Arraylist. I also added some unit tests for the backend (Database class), I had to do a lot of mocking with mockito. 
 
 ## Overall team
-This week, the team worked well. We did our usual scum meetings on tuesday and thursday. We could still try to do the merging a little bit earlier.
+This week, the team worked well. We did our usual scrum meetings on tuesday and thursday. We could still try to do the merging a little bit earlier.
