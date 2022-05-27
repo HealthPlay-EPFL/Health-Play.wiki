@@ -9,6 +9,7 @@ The new tests were implemented without problems locally but cirrus as always cau
 This two weeks, I fixed most of the bugs in Planthunt so it is as playable as possible, as well as added some more in depth tests for the lobby activities. I fixed a couple of buggy visuals. Lobby took longer than expected to fix but visual bugs were easier to fix than I thought. I add some problems with the tests since Cirrus decided to stop considering our tests at some point and some tests randomly fail when I run them locally.
 
 ## Ozan
+These weeks, I spent most of my time doing tests as this sprint is graded on the coverage. Unfortunately, I had a lot of problems again to make the tests for the camera work. I spent more time on this than on the product point task. I was able to make some coverage on the camera tests because I had to use a function not availavle in Java, hence I had to change the code to a Kotlin test. I was hence able to make it work somehow. I am pretty happy about my work and how the app looks. Next week, I will just enhance the layout of the application, as this will be our final sprint.
 
 ## Antoine M.
 
