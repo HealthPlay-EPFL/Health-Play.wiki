@@ -2,6 +2,9 @@
 
 ## Etienne (Scrum Master)
 
+These two weeks, I did a lot of testing and debugging, removed unnecessary activities, I did not encounter any major problems.
+The only small problem I encountered is that if the buttons are not fully visible on the screen, Cirrus can't click on them.
+
 ## Albin
 The new tests were implemented without problems locally but cirrus as always causes problems. The redisign of the setting of the app was easy to perform. However it causes problems whit the test that I have changed consequently. The offline version of kneetag was complicated because for every problem that playing without connection causes I have to test it on the emulator and understand the diffrent errors.  
 
@@ -17,3 +20,5 @@ These weeks, I spent most of my time doing tests as this sprint is graded on the
 Overall the sprint went well. I struggled a lot on the interface to create the invitation, but I figured it out and used a basic list with friend username. The testing part wasn't hard, but I couldn't use the connectedCheck locally because some test were failing all the time, even tho it didn't when I launch them individually... Finally, setting the online status when in the app instead of in the chat was pretty easy, and it enabled me to modularize more my code.
 
 ## Overall team
+
+This week the team did their work very well, everybody merged earlier than usual, We did our usual scrum meetings on tuesday and thursday. The only problem we got is that cirrus  do not do the android tests anymore.
