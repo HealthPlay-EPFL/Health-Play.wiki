@@ -22,4 +22,4 @@ Overall the sprint went well. I struggled a lot on the interface to create the i
 
 ## Overall team
 
-This week the team did their work very well, everybody merged earlier than usual, We did our usual scrum meetings on tuesday and thursday. The only problem we got is that cirrus  do not do the android tests anymore.
+This week the team did their work very well, everybody merged earlier than usual, We did our usual scrum meetings on tuesday and thursday. The only problem we got is that cirrus  does not do the android tests anymore.
