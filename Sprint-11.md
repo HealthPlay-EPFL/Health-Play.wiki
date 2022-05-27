@@ -3,7 +3,7 @@
 ## Etienne (Scrum Master)
 
 ## Albin
-The new tests were implemented without problems locally but cirrus as always causes problems. The redisign of the setting of the app was easy to perform. However it causes problems whit the test that I have change consequently. The offline version of kneetag was complicated because for every problem that playing without connection causes I have to test it on the emulator and understand the diffrent errors.  
+The new tests were implemented without problems locally but cirrus as always causes problems. The redisign of the setting of the app was easy to perform. However it causes problems whit the test that I have changed consequently. The offline version of kneetag was complicated because for every problem that playing without connection causes I have to test it on the emulator and understand the diffrent errors.  
 
 ## Antoine R.
 
